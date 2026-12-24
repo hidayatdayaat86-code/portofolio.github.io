@@ -85,12 +85,6 @@
   width: 100%;
   margin: 40px auto;
 }
-.hiasan-ikon img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  border-radius: 50%;
-}
 .hiasan-area .medsos { margin: 0; }
 
 .hiasan-kolom {
@@ -160,13 +154,47 @@
   to   { opacity: 1; transform: scale(1); }
 }
 
-/* ===== Layar HP: tombol di atas, ikon hiasan di bawahnya ===== */
+/* gambar sendiri sebagai ikon */
+.hiasan-ikon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* ===== Layar HP: ikon hiasan tetap di kiri dan kanan tombol ===== */
 @media (max-width: 760px) {
-  .hiasan-area { flex-wrap: wrap; gap: 16px; }
-  .hiasan-area .medsos { order: -1; flex-basis: 100%; }
-  .hiasan-kolom { flex: 1; width: auto; }
-  .hiasan-item { gap: 10px; }
-  .hiasan-kolom.kiri  .hiasan-item:nth-child(2) { margin-right: 0; }
-  .hiasan-kolom.kanan .hiasan-item:nth-child(2) { margin-left: 0; }
-  .hiasan-ikon { width: 46px; height: 46px; font-size: 22px; }
+  .hiasan-area { flex-wrap: nowrap; gap: 2px; }
+
+  /* kolom samping dibuat ramping */
+  .hiasan-kolom { flex: 0 1 66px; width: 66px; min-width: 0; gap: 14px; }
+  .hiasan-kolom.kiri, .hiasan-kolom.kanan { align-items: center; }
+  .hiasan-kolom.kiri .hiasan-item,
+  .hiasan-kolom.kanan .hiasan-item { flex-direction: column-reverse; gap: 9px; }
+  .hiasan-kolom.kiri .hiasan-item:nth-child(2),
+  .hiasan-kolom.kanan .hiasan-item:nth-child(2) { margin: 0; }
+  .hiasan-ikon { width: 42px; height: 42px; font-size: 20px; }
+
+  /* balon chat di atas ikon, ekornya menghadap ke bawah */
+  .hiasan-kolom .hiasan-chat { padding: 4px 6px; font-size: 11px; border-radius: 8px; transform-origin: bottom center; }
+  .hiasan-kolom .hiasan-chat::before {
+    top: 100%;
+    left: 50%;
+    right: auto;
+    margin-left: -5px;
+    border-top: 6px solid #fff;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+  }
+
+  /* tombol Media Sosial dan lingkarannya diperkecil */
+  .hiasan-area .medsos { flex: 0 0 196px; width: 196px; height: 220px; }
+  .medsos .medsos-tombol { width: 84px; height: 84px; margin: -42px 0 0 -42px; font-size: 13px; }
+  .medsos .medsos-ikon { width: 44px; height: 44px; margin: -22px 0 0 -22px; font-size: 20px; }
+  .medsos.buka .medsos-ikon {
+    transform: translate(calc(var(--x) * .65), calc(var(--y) * .65)) scale(1);
+  }
+  .medsos.buka .medsos-ikon:hover {
+    transform: translate(calc(var(--x) * .65), calc(var(--y) * .65)) scale(1.1);
+  }
 }
