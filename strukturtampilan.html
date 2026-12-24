@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>portofolio</title>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script
+      defer
+      src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/brands.min.js"
+    ></script>
+    <script
+      defer
+      src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/fontawesome.min.js"
+    ></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style-web1.css" />
+    <link rel="stylesheet" href="medsos.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="#" class="nav-barlogo">BIO<span>GRAFI</span></a>
+      <div class="nav-menu">
+        <a href="#home" onclick="tampilkanUtama('home')">Home</a>
+        <a href="#about" onclick="tampilkanUtama('about')">About</a>
+        <a href="#contact" onclick="tampilkanUtama('contact')">Contact</a>
+      </div>
+      <div class="icon">
+        <a href="#" id="bookmark"><i data-feather="bookmark"></i></a>
+        <a href="#" id="activity"><i data-feather="activity"></i></a>
+        <a href="#" id="menu"><i data-feather="menu"></i></a>
+      </div>
+    </nav>
+    <section class="zero-section" id="home">
+      <div class="orang">
+        <img src="gambar/me2.png" alt="orang" />
+      </div>
+      <main class="content">
+        <h1>
+          Welcome to My <span1><span>B</span>iography</span1>
+        </h1>
+        <p>
+          Jika kamu kepo seperti apa saya dan background kehidupan saya click
+          dibawah ini
+        </p>
+        <button
+          class="btn-learn"
+          onclick="tampilkanSection('data', 'bio', 'pict', 'extra', 'design')"
+        >
+          Learn More
+        </button>
+      </main>
+    </section>
+    <section class="about-section" id="about">
+      <div class="about-content">
+        <h2>About Me</h2>
+        <p>
+          Mahasiswa matematika di Institut Teknologi BJ Habibie, Parepare. yang
+          kalau malas malas banget kalau rajin rajin banget dan menguasai dunia
+          dengan tujuan hidup ingin menjadi seorang data analist atau seorang
+          designer ui/ux dan ingin menjadi seorang programmer handal yang bisa
+          ngehek nomor wangsaf
+        </p>
+      </div>
+    </section>
+    <section class="contact-section" id="contact">
+      <div class="contact-content">
+        <h2>tanya tanya</h2>
+        <p>insya allah dibaca, jika pertanyaanya masih logis dan sopan</p>
+        <div class="contact-links">
+          <!-- Link Instagram -->
+          <a
+            href="https://ngl.link/masdayay_1"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-contact"
+          >
+            <i data-feather="instagram"></i> ngl link
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="data-section sembunyi" id="data">
+      <h class="judul-bio"> biografi umum</h>
+      <div class="data-wrapper">
+        <!-- Card Samping Kiri -->
+        <div class="data-card side-card">
+          <h3>Pendidikan</h3>
+          <p>SMA 3 PINRANG tahun ajaran 2022-2025</p>
+          <p>
+            INSTITUT TEKNOLOGI BJ HABIBIE angkatan 2025 program studi matematika
+          </p>
+        </div>
+
+        <!-- Card Utama Tengah -->
+        <div class="data-card main-card">
+          <h2>Perkenalan</h2>
+          <p>
+            Nama : <span>Hidayatullah</span><br />
+            TTL : <span>Pinrang, 04 januari 2007</span><br />
+            Umur : <span>20 Tahun</span><br />
+            Jenis Kelamin : <span>Laki-laki</span><br />
+            Agama : <span>Islam</span><br />
+            Alamat : <span>JL.pemuda Parepare Sulawesi-selatan </span>
+          </p>
+          <button class="btn-learn" onclick="tampilkanUtama()">Kembali</button>
+        </div>
+
+        <!-- Card Samping Kanan -->
+        <div class="data-card side-card">
+          <h3>Keahlian</h3>
+          <ol class="list">
+            <li>design grafis</li>
+            <li>microsoft office</li>
+            <li>ui design</li>
+            <li>problem solve</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+    <section class="design-section sembunyi" id="design">
+      <h3 class="slider-title">MY DESIGN</h3>
+      <div class="slider-wrapper" id="sliderWrapper">
+        <div class="card-item aktif">
+          <img src="design/d1.webp" alt="Foto 1" />
+          <p>Card 1</p>
+        </div>
+        <div class="card-item">
+          <img src="design/d2.jpg" alt="Foto 2" />
+          <p>Card 2</p>
+        </div>
+        <div class="card-item">
+          <img src="design/d5.webp" alt="Foto 3" />
+          <p>Card 3</p>
+        </div>
+        <div class="card-item">
+          <img src="design/d6.webp" alt="Foto 4" />
+          <p>Card 4</p>
+        </div>
+        <div class="card-item">
+          <img src="design/d7.webp" alt="Foto 4" />
+          <p>Card 4</p>
+        </div>
+        <div class="card-item">
+          <img src="design/d8.webp" alt="Foto 4" />
+          <p>Card 4</p>
+        </div>
+        <div class="card-item">
+          <img src="design/d9.webp" alt="Foto 4" />
+          <p>Card 4</p>
+        </div>
+        <div class="card-item">
+          <img src="design/d10.webp" alt="Foto 4" />
+          <p>Card 4</p>
+        </div>
+        <div class="card-item">
+          <img src="design/d11.webp" alt="Foto 4" />
+          <p>Card 4</p>
+        </div>
+        <div class="card-item">
+          <img src="design/d12.webp" alt="Foto 4" />
+          <p>Card 4</p>
+        </div>
+      </div>
+      <div class="promotion-block">
+        <h3 class="slider-title">DESIGN PROMOTION</h3>
+        <div class="promotion-design">
+          <img src="design/d3.webp" alt="foto" />
+          <img src="design/d4.webp" alt="foto" />
+        </div>
+      </div>
+      <div class="promotion-block">
+        <h3 class="slider-title">DESIGN WEB UI</h3>
+        <div class="web-design">
+          <img src="gambar/loginpage.png" alt="foto" />
+          <img src="gambar/tampilanui.png" alt="foto" />
+        </div>
+      </div>
+      <div class="medsos">
+        <p class="app-title">Aplikasi design dan ai bantuan yang kugunakan</p>
+        <div class="medsos-orbit"></div>
+        <button class="medsos-tombol" type="button" aria-expanded="false">
+          Media<br />Sosial
+        </button>
+      </div>
+    </section>
+    <section class="foto-section sembunyi" id="pict">
+      <!-- TUMPUKAN 1 -->
+      <div class="kelompok-foto">
+        <h3 class="judul-tumpukan">ORANGNYA</h3>
+        <div class="tumpukan-kartu">
+          <div class="kartu-foto pos-1" onclick="pilihKartu(this)">
+            <img src="gambar/me.jpeg" alt="Foto 1" />
+            <div class="caption-foto">orang ganteng</div>
+          </div>
+          <div class="kartu-foto pos-2" onclick="pilihKartu(this)">
+            <img src="gambar/mini-me.jpeg" alt="Foto 2" />
+            <div class="caption-foto">dayat kecil</div>
+          </div>
+          <div class="kartu-foto pos-3" onclick="pilihKartu(this)">
+            <img src="gambar/me-sister.jpeg" alt="Foto 3" />
+            <div class="caption-foto">dayat kecil dengan adik</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TUMPUKAN 2 -->
+      <div class="kelompok-foto">
+        <h3 class="judul-tumpukan">SOSMED</h3>
+        <div class="tumpukan-kartu">
+          <div class="kartu-foto pos-1" onclick="pilihKartu(this)">
+            <img src="gambar/tiktok.jpeg" alt="Foto 1" />
+            <div class="caption-foto">TIKTOK</div>
+          </div>
+          <div class="kartu-foto pos-2" onclick="pilihKartu(this)">
+            <img src="gambar/instagram.jpeg" alt="Foto 2" />
+            <div class="caption-foto">INSTAGRAM</div>
+          </div>
+          <div class="kartu-foto pos-3" onclick="pilihKartu(this)">
+            <img src="gambar/tiktok2.jpeg" alt="Foto 3" />
+            <div class="caption-foto">TIKTOK lainnya</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TUMPUKAN 3 -->
+      <div class="kelompok-foto">
+        <h3 class="judul-tumpukan">LAINNYA</h3>
+        <div class="tumpukan-kartu">
+          <div class="kartu-foto pos-1" onclick="pilihKartu(this)">
+            <img src="gambar/qoutes1.jpeg" alt="Foto 1" />
+            <div class="caption-foto">qoute</div>
+          </div>
+          <div class="kartu-foto pos-2" onclick="pilihKartu(this)">
+            <img src="gambar/qoutes2.jpeg" alt="Foto 2" />
+            <div class="caption-foto">qoute</div>
+          </div>
+          <div class="kartu-foto pos-3" onclick="pilihKartu(this)">
+            <img src="gambar/qoutes3.jpeg" alt="Foto 3" />
+            <div class="caption-foto">qoute</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="extra-section sembunyi" id="extra">
+      <div class="extra-content">
+        <h2>digidaw</h2>
+        <p>
+          skills ku memang tidak sehebat orang",tapi diriku tidak akan berhenti untuk terus berkembang demi masa depan ku, dan seseorang yang akan menemaniku seumur hidup suatu saat nanti.
+          
+        </p>
+      </div>
+    </div>
+    <section class="lanjutan sembunyi" id="bio">
+      <h class="jawa"> hay semuanyaaaaa</h>
+    </section>
+    <script>
+      feather.replace();
+    </script>
+    <script src="program1.js"></script>
+    <script src="medsos.js"></script>
+  </body>
+</html>
